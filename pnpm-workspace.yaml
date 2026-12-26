@@ -1,8 +1,13 @@
 allowBuilds:
   sharp: set this to true or false
 overrides:
+  domutils: 4.1.2
+  css-what: ^8.1.0
+  parse5: ^8.1.1
   minimatch: ^3.1.4
   postcss: ^8.5.18
   sharp: ^0.35.0
 patchedDependencies:
   '@distube/ytsr': patches/@distube__ytsr.patch
+  # Cheerio Select and CSS Select use domutils as their selector adapter.
+  domutils@4.1.2: patches/domutils.patch
